@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoboMind AI | Missions</title><link rel="stylesheet" href="css/missions.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><header><a href="index.html">RM <b>ROBOMIND AI</b></a><nav><a href="command-center.html">COMMAND</a><a href="simulation.html">SIMULATION</a><a href="ai-brain.html">AI BRAIN</a><a class="active" href="missions.html">MISSIONS</a><a href="analytics.html">ANALYTICS</a></nav></header><main><p>OPERATIONS / MISSION HISTORY</p><h1>MISSION <span>CONTROL</span></h1><section class="table"><div class="row head"><b>ID</b><b>TASK</b><b>ROBOT</b><b>TIME</b><b>STATUS</b></div><div class="row"><span>RM-001</span><span>Red package → Zone B</span><span>RM-01</span><span>00:09</span><strong>VERIFIED</strong></div><div class="row"><span>RM-002</span><span>Inspect Shelf A</span><span>RM-01</span><span>00:14</span><strong>VERIFIED</strong></div><div class="row"><span>RM-003</span><span>Return to charging station</span><span>RM-02</span><span>00:21</span><strong>VERIFIED</strong></div><div class="row"><span>RM-004</span><span>Obstacle recovery test</span><span>RM-01</span><span>00:32</span><strong class="warning">RE-PLANNED</strong></div></section>
+<section class="rm-enhance">
+ <div class="rm-section-title"><div><h2>Mission Intelligence</h2><p>Search, filter and export the autonomous mission record.</p></div><span class="rm-clock"></span></div>
+ <div class="rm-card"><input id="missionSearch" class="rm-search" placeholder="Search mission ID, task, robot or status...">
+  <div class="rm-filterbar"><button class="rm-filter active" data-filter="ALL">ALL</button><button class="rm-filter" data-filter="VERIFIED">VERIFIED</button><button class="rm-filter" data-filter="RE-PLANNED">RE-PLANNED</button><button class="rm-filter" data-filter="FAILED">FAILED</button><button class="rm-btn" id="exportMissions">EXPORT CSV</button></div>
+ </div>
+ <div class="rm-grid">
+  <div class="rm-card"><h3>TODAY</h3><div class="rm-value rm-counter" data-value="24">0</div><p>Missions executed</p></div>
+  <div class="rm-card"><h3>VERIFIED</h3><div class="rm-value rm-counter" data-value="23">0</div><p>Successful outcomes</p></div>
+  <div class="rm-card"><h3>REPLANS</h3><div class="rm-value rm-counter" data-value="7">0</div><p>Adaptive recoveries</p></div>
+  <div class="rm-card"><h3>AVG CONFIDENCE</h3><div class="rm-value">94.8%</div><p>Across all missions</p></div>
+ </div>
+</section>
+</main><script src="js/missions.js"></script><script src="js/enhancements.js"></script><script src="js/page-features.js"></script></body></html>

@@ -1,0 +1,1 @@
+const b=document.getElementById("bot"),s=document.getElementById("state");document.getElementById("start").onclick=()=>{s.textContent="EXECUTING";b.style.left="75%";b.style.top="70%";setTimeout(()=>s.textContent="MISSION VERIFIED",1500)};document.getElementById("reset").onclick=()=>{s.textContent="READY";b.style.left="15%";b.style.top="22%"};

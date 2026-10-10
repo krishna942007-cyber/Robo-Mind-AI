@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoboMind AI | Command Center</title><link rel="stylesheet" href="css/command-center.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><header><a href="index.html">RM <b>ROBOMIND AI</b></a><nav><a href="index.html">HOME</a><a class="active" href="command-center.html">COMMAND</a><a href="simulation.html">SIMULATION</a><a href="ai-brain.html">AI BRAIN</a><a href="missions.html">MISSIONS</a><a href="analytics.html">ANALYTICS</a></nav><span>● ONLINE</span></header><main><p>ROBO / OPERATIONS</p><h1>COMMAND CENTER</h1><section class="layout"><aside class="panel"><h3>MISSION COMMAND</h3><textarea id="missionInput">Move the red package from Shelf A to Zone B.</textarea><button id="execute">EXECUTE MISSION →</button><div class="status">AI PLANNER <b>READY</b></div><div class="status">ROBOT LINK <b>CONNECTED</b></div><div class="status">SIMULATION <b>ACTIVE</b></div></aside><section class="panel"><h3>ROBOT SIMULATION <b id="state">STANDBY</b></h3><div class="warehouse"><div class="zone shelf">SHELF A</div><div class="zone target">ZONE B</div><div class="obstacle one"></div><div class="obstacle two"></div><div id="robot">RM</div></div><div class="telemetry"><span>BATTERY <b id="battery">87%</b></span><span>SPEED <b id="speed">0.0 m/s</b></span><span>STATUS <b id="robotStatus">READY</b></span></div></section><aside class="panel copilot"><h3>AI COPILOT</h3><div class="intent">INTENT<br><strong>PACKAGE DELIVERY</strong></div><p>01 UNDERSTAND ✓</p><p>02 PLAN <b id="s2">○</b></p><p>03 EXECUTE <b id="s3">○</b></p><p>04 VERIFY <b id="s4">○</b></p><div class="confidence">AI CONFIDENCE <strong id="confidence">94%</strong></div></aside></section><section class="panel log"><h3>MISSION LOG</h3><div id="logs">System initialized. Waiting for mission.</div></section>
+<section class="rm-enhance">
+ <div class="rm-section-title"><div><h2>Mission Intelligence</h2><p>Control, observe and recover without leaving the command layer.</p></div><span class="rm-clock"></span></div>
+ <div class="rm-grid">
+  <div class="rm-card"><div class="rm-icon">⚡</div><h3>RESPONSE TIME</h3><div class="rm-value">184 ms</div><p>Planner API round trip</p></div>
+  <div class="rm-card"><div class="rm-icon">◉</div><h3>LOCALIZATION</h3><div class="rm-value" data-live-value data-live-value="98.4">98.4%</div><p>Sensor fusion confidence</p></div>
+  <div class="rm-card"><div class="rm-icon">↻</div><h3>RECOVERY</h3><div class="rm-value">07</div><p>Adaptive replans today</p></div>
+  <div class="rm-card"><div class="rm-icon">▣</div><h3>FLEET LOAD</h3><div class="rm-value">62%</div><p>12 simulated units</p></div>
+ </div>
+ <div class="rm-section-title"><div><h2>Quick Operations</h2><p>Pre-built commands for fast demonstrations</p></div></div>
+ <div class="rm-card"><div class="rm-actions">
+   <button class="rm-btn" data-cmd="Scan warehouse for obstacles">SCAN ENVIRONMENT</button>
+   <button class="rm-btn" data-cmd="Deliver red package to Zone B">DELIVER PACKAGE</button>
+   <button class="rm-btn" data-cmd="Inspect Shelf A">INSPECT SHELF</button>
+   <button class="rm-btn danger" id="emergency">EMERGENCY STOP</button>
+ </div></div>
+ <div class="rm-section-title"><div><h2>Autonomous Event Stream</h2><p>Robot telemetry, planner decisions and verification signals</p></div><span class="rm-badge">STREAMING</span></div>
+ <div class="rm-card"><div class="rm-feed" id="eventFeed">
+  <div><b>22:41:08</b> PERCEPTION — Shelf A object detected</div><div><b>22:41:09</b> PLANNER — 6 action steps generated</div><div><b>22:41:10</b> CONTROL — navigation target locked</div><div><b>22:41:12</b> SENSOR — obstacle distance 1.82m</div><div><b>22:41:14</b> VERIFY — package grasp confidence 97%</div>
+ </div></div>
+</section>
+</main><script src="js/command-center.js"></script><script src="js/enhancements.js"></script><script src="js/page-features.js"></script></body></html>

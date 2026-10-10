@@ -1,0 +1,1 @@
+document.querySelectorAll(".row:not(.head)").forEach(r=>r.onclick=()=>{r.style.background="rgba(0,234,255,.06)";setTimeout(()=>r.style.background="",700)});

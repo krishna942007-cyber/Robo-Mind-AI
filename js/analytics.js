@@ -1,0 +1,1 @@
+document.querySelectorAll("[data-value]").forEach(e=>{let t=+e.dataset.value,n=0,x=setInterval(()=>{n+=Math.ceil(t/30);if(n>=t){n=t;clearInterval(x)}e.textContent=n},35)});

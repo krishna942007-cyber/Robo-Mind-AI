@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoboMind AI | Simulation</title><link rel="stylesheet" href="css/simulation.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><header><a href="index.html">RM <b>ROBOMIND AI</b></a><nav><a href="command-center.html">COMMAND</a><a class="active" href="simulation.html">SIMULATION</a><a href="ai-brain.html">AI BRAIN</a><a href="missions.html">MISSIONS</a><a href="analytics.html">ANALYTICS</a></nav></header><main><p>NVIDIA ISAAC ENVIRONMENT</p><h1>ROBOT <span>SIMULATION</span></h1><div class="layout"><section class="world"><div class="label shelf">SHELF A</div><div class="label target">ZONE B</div><div class="box one"></div><div class="box two"></div><div id="bot">RM</div></section><aside><div class="card">ENVIRONMENT<strong>WAREHOUSE-01</strong></div><div class="card">ROBOT<strong>RM-UNIT-01</strong></div><div class="card">MISSION<strong id="state">READY</strong></div><button id="start">START SIMULATION</button><button id="reset">RESET</button></aside></div>
+<section class="rm-enhance">
+ <div class="rm-section-title"><div><h2>Simulation Telemetry</h2><p>Inspect the virtual world like an autonomous robotics lab.</p></div><span class="rm-badge">ISAAC-READY</span></div>
+ <div class="rm-grid">
+  <div class="rm-card"><div class="rm-icon">◉</div><h3>OBJECT DETECTION</h3><div class="rm-value">14</div><p>Tracked scene objects</p></div>
+  <div class="rm-card"><div class="rm-icon">⌖</div><h3>PATH SCORE</h3><div class="rm-value">93%</div><p>Collision-free estimate</p></div>
+  <div class="rm-card"><div class="rm-icon">♧</div><h3>SENSOR FUSION</h3><div class="rm-value">6/6</div><p>Sensor channels active</p></div>
+  <div class="rm-card"><div class="rm-icon">↻</div><h3>FRAME RATE</h3><div class="rm-value">60 FPS</div><p>Simulation target</p></div>
+ </div>
+ <div class="rm-section-title"><div><h2>Environment Controls</h2><p>Change simulation conditions to test adaptive behavior.</p></div></div>
+ <div class="rm-card">
+  <div class="rm-actions"><button class="rm-btn" id="weatherBtn">WEATHER: CLEAR</button><button class="rm-btn" id="obstacleBtn">ADD OBSTACLE</button><button class="rm-btn" id="sensorBtn">SENSOR OVERLAY</button><button class="rm-btn danger" id="failureBtn">INJECT FAILURE</button></div>
+  <div class="rm-tags"><span class="rm-tag live">LIDAR ONLINE</span><span class="rm-tag live">RGB CAMERA ONLINE</span><span class="rm-tag live">DEPTH ONLINE</span><span class="rm-tag">NAV MESH: VALID</span></div>
+ </div>
+ <div class="rm-section-title"><div><h2>Sensor Console</h2><p>Live virtual perception snapshot</p></div></div>
+ <div class="rm-card"><div class="rm-terminal" id="sensorConsole"><div class="ok">[LIDAR] 360° scan complete — 842 points</div><div class="ai">[VISION] red_package confidence 0.987</div><div>[DEPTH] nearest obstacle 1.82m</div><div>[NAV] route valid / 4 waypoints</div></div></div>
+</section>
+</main><script src="js/simulation.js"></script><script src="js/enhancements.js"></script><script src="js/page-features.js"></script></body></html>

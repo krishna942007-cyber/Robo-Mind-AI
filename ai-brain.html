@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RoboMind AI | AI Brain</title><link rel="stylesheet" href="css/ai-brain.css"><link rel="stylesheet" href="css/enhancements.css"></head><body><header><a href="index.html">RM <b>ROBOMIND AI</b></a><nav><a href="command-center.html">COMMAND</a><a href="simulation.html">SIMULATION</a><a class="active" href="ai-brain.html">AI BRAIN</a><a href="missions.html">MISSIONS</a><a href="analytics.html">ANALYTICS</a></nav></header><main><p>NEURAL MISSION PLANNER / LIVE TRACE</p><h1>AI <span>BRAIN</span></h1><section class="brain"><div class="core">RM</div><div class="nodes"><i>PERCEPTION</i><i>REASONING</i><i>PLANNING</i><i>VERIFICATION</i></div><article><small>CURRENT REASONING TRACE</small><h2 id="reason">Understanding user intent...</h2><div class="bar"><i id="confidence"></i></div><strong id="percent">91%</strong></article></section>
+<section class="rm-enhance">
+ <div class="rm-section-title"><div><h2>Cognitive Pipeline</h2><p>Click a stage to inspect what the autonomous planner is doing.</p></div><span class="rm-badge">MODEL ACTIVE</span></div>
+ <div class="rm-grid">
+  <div class="rm-card brain-stage" data-stage="Perception"><div class="rm-icon">◉</div><h3>PERCEPTION</h3><p>Objects, positions, obstacles and scene state.</p></div>
+  <div class="rm-card brain-stage" data-stage="Reasoning"><div class="rm-icon">◇</div><h3>REASONING</h3><p>Maps human intent to safe robot behavior.</p></div>
+  <div class="rm-card brain-stage" data-stage="Planning"><div class="rm-icon">⌁</div><h3>PLANNING</h3><p>Builds ordered actions with constraints.</p></div>
+  <div class="rm-card brain-stage" data-stage="Verification"><div class="rm-icon">✓</div><h3>VERIFICATION</h3><p>Checks the world state and decides whether to retry.</p></div>
+ </div>
+ <div class="rm-section-title"><div><h2>Reasoning Console</h2><p>Structured output preview for robot control</p></div></div>
+ <div class="rm-split">
+  <div class="rm-card"><div class="rm-terminal" id="brainConsole"><div class="ai">[INTENT] deliver_package</div><div>[ENTITY] red_package</div><div>[SOURCE] shelf_A</div><div>[TARGET] zone_B</div><div class="ok">[PLAN] locate → navigate → pick → navigate → place → verify</div><div>[SAFETY] collision risk: LOW</div></div></div>
+  <div class="rm-card"><h3>MISSION JSON</h3><pre style="white-space:pre-wrap;color:#87b9d0;font:9px/1.7 monospace">{
+ "action": "navigate",
+ "target": "shelf_A",
+ "priority": "normal",
+ "verify": true
+}</pre><button class="rm-btn" id="copyJson">COPY STRUCTURED PLAN</button></div>
+ </div>
+</section>
+</main><script src="js/ai-brain.js"></script><script src="js/enhancements.js"></script><script src="js/page-features.js"></script></body></html>
